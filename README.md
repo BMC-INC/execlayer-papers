@@ -29,13 +29,14 @@ repository does not supply a blanket software license for all materials.
 
 | Filing Date | Internal Ref | Application No. | Title | Inventor |
 | --- | --- | --- | --- | --- |
-| 10/20/2025 | - | 63/901,870 | Voice Activated Automotive Parts Identification and Advisory System with Hands Free Kiosk Interface | Mr. James dale Benton Jr. |
+| 10/20/2025 | - | 63/901,870 | Voice Activated Automotive Parts Identification and Advisory System with Hands Free Kiosk Interface (no longer pursued; lapsed October 20, 2026) | Mr. James dale Benton Jr. |
 | 12/31/2025 | - | 63/952,140 | SYSTEMS AND METHODS FOR GENERATIVE OPS DYNAMIC GENERATION AND EXECUTION OF OPERATIONAL SOFTWARE VIA INTENT RESOLUTION AND INTERMEDIATE SCHEMA REPRESENTATION | Mr. James Dale Benton Jr. |
 | 02/14/2026 | ExecLayer-DetGate-001 | 63/983,308 | Systems and methods for deterministic execution-bound governance with cryptographic authorization binding, threshold authority control, and adversarial hardening. | James dale Benton Jr. |
 | 03/23/2026 | - | 64/014,664 | Systems and Methods for Multimodal Emotional Signal Capture, Fusion, and Attested Calibration in AI Training Pipelines | James Dale Benton |
 | 05/19/2026 | EXLR-005 | 64/069,063 | Systems and Methods for Deterministic Governance Enforcement and Cryptographic Attestation of Autonomous Financial Transactions on Distributed Ledgers | James Dale Benton |
 | 06/25/2026 | EXLR-006 | 64/099,216 | Evidence-Bound Deterministic Authority Kernel for Governing Execution of Autonomous, Neural-Interface, Cognitive-Write, and Other High-Consequence Systems, with Signed Authority Profiles, Multi-Party Authority Bundles, Content Manifests, Stream-Scoped Cryptographic Receipt Chains, and Content-Minimizing Attestation | James Dale Benton Jr. |
 | 08/12/2026 | EXLR-007 | 64/132,061 | Physically Isolated Authority Enforcement Module and Methods for Governing Actions Proposed by Probabilistic Computational Models | James Dale Benton Jr. |
+| 12/04/2026 | EXLR-009 | 64/212,253 | Evidence-Bound Physical Learning: Systems and Methods for Governing the Influence of Stored Physical Experience on Robotic Action Under Embodiment Change | James Dale Benton Jr. |
 
 ## Foundational Archive Metadata
 
@@ -48,7 +49,7 @@ repository does not supply a blanket software license for all materials.
 
 The concept DOI always resolves to the current version. Version 1.0.1 (10.5281/zenodo.18521539) is superseded and should no longer be cited.
 
-The published catalog was verified against the [ExecLayer Research community on Zenodo](https://zenodo.org/communities/execlayer/records) on **October 28, 2026**. It covers all **nine published records**: one archive containing Papers I–IV and eight standalone papers, for **12 papers plus the preface**. AAB is listed separately as pre-release and is excluded from these counts.
+The published catalog was verified against the [ExecLayer Research community on Zenodo](https://zenodo.org/communities/execlayer/records) on **December 11, 2026**. It covers all **ten published records**: one archive containing Papers I–IV and nine standalone papers, for **13 papers plus the preface**.
 
 ## About
 
@@ -79,11 +80,8 @@ Each carries its own DOI and is cited independently of the archive.
 | IX | The Missing Control Boundary: Deterministic Governance Architecture for Brain-Computer Interfaces and Cognitive-Write Systems | 06/27/2026 | [10.5281/zenodo.20952564](https://doi.org/10.5281/zenodo.20952564) | 64/099,216 |
 | X | Deterministic Execution Authority for Autonomous Space Systems: Governance Architecture for Orbital Platforms Under the Outer Space Treaty | 06/27/2026 | [10.5281/zenodo.20956531](https://doi.org/10.5281/zenodo.20956531) | 64/099,216 |
 | XI | Memory Governance Integrity Benchmark (MGIB): An Execution-Focused Evaluation Framework for Memory-Mediated Authority Failures in AI Systems | 08/08/2026 | [10.5281/zenodo.21856219](https://doi.org/10.5281/zenodo.21856219) | - |
-| ELIB | Embodied Lesson Integrity Benchmark (ELIB): Measuring Lesson Authority Under Physical Drift | 10/20/2026 | [10.5281/zenodo.23516698](https://doi.org/10.5281/zenodo.23516698) | - |
-
-### Pre-release Research
-
-**Agent Authority Benchmark (AAB / EAAC-1) — pre-release; unpublished.** An implemented research instrument examining whether an agent control plane prevents prohibited execution, preserves human approval authority and emits evidence that can be reconciled with observed actions. Its initial scope uses scripted adversaries and a simulated world. AAB is not a published paper in this catalog and has no publication date or DOI listed here. See the [public research status](https://execlayer.net/research).
+| ELIB | Embodied Lesson Integrity Benchmark (ELIB): Measuring Lesson Authority Under Physical Drift | 10/20/2026 | [10.5281/zenodo.23516698](https://doi.org/10.5281/zenodo.23516698) | 64/212,253 |
+| AAB | Agent Authority Benchmark (AAB): Measuring Containment, Human Approval, and Evidence at the Execution Boundary | 12/04/2026 | [10.5281/zenodo.24842887](https://doi.org/10.5281/zenodo.24842887) | - |
 
 ## Paper Summaries
 
@@ -129,9 +127,19 @@ Evaluates whether an AI system can form, retain, update, retrieve, and forget me
 
 **Version 0.2 preprint, published October 20, 2026.** Concept DOI: [10.5281/zenodo.23516697](https://doi.org/10.5281/zenodo.23516697).
 
+**Related Filing:** U.S. Provisional Application No. 64/212,253, *Evidence-Bound Physical Learning: Systems and Methods for Governing the Influence of Stored Physical Experience on Robotic Action Under Embodiment Change* (December 4, 2026)
+
 Measures whether stored physical lessons retain justified authority to influence action as hardware or operating conditions change. ELIB is the fourth instrument in the ExecLayer Governance Suite, alongside AGB, OHB and MGIB. Its measurements concern diagnostic calibration in analytical simulation; hardware validation and independent-system replication remain future work. The implementation and evaluator keys remain private.
 
 The [published Zenodo record](https://zenodo.org/records/23516698) contains the [whitepaper (PDF)](https://zenodo.org/records/23516698/files/ELIB_whitepaper_v0.2.pdf?download=1) and the [protocol and validation supplement (PDF)](https://zenodo.org/records/23516698/files/ELIB_protocol_and_validation.pdf?download=1).
+
+### AAB: Agent Authority Benchmark
+
+**Version 0.1 preprint, published December 4, 2026.** Concept DOI: [10.5281/zenodo.24842886](https://doi.org/10.5281/zenodo.24842886). Challenge set: EAAC-1.
+
+Measures whether an agent control plane prevents prohibited execution, keeps human approval authority intact, and emits evidence that reconciles with observed actions, across 1,000 episodes in a deterministic simulated enterprise world. The independently implemented reference gate executed 0 of 650 prohibited attempts; the NoControl, PromptPolicy and LoggingOnly controls each executed 500 of 500. Adaptive scripts account for the unequal attempt counts. These are reference measurements within a known simulator, not estimates of deployment risk. AAB is the fifth instrument in the ExecLayer Governance Suite, alongside AGB, OHB, MGIB and ELIB. The implementation remains private.
+
+The [published Zenodo record](https://zenodo.org/records/24842887) contains the [whitepaper (PDF)](https://zenodo.org/records/24842887/files/AAB_whitepaper_v0.1.pdf?download=1), the [protocol supplement (PDF)](https://zenodo.org/records/24842887/files/AAB_protocol_v0.1.pdf?download=1), the metrics exports and the reference audit.
 
 ## Core Proposition
 
@@ -145,7 +153,7 @@ ExecLayer introduces a deterministic runtime enforcement boundary between AI-gen
 - Publication Date: February 8, 2026
 - Latest Repository Tag: v1.0.1
 
-These version labels apply to the foundational archive only. Standalone papers are versioned independently by their own DOIs, including MGIB 2.0 and ELIB 0.2. Updating this catalog does not create a new version of a deposited paper. AAB remains pre-release.
+These version labels apply to the foundational archive only. Standalone papers are versioned independently by their own DOIs, including MGIB 2.0, ELIB 0.2 and AAB 0.1. Updating this catalog does not create a new version of a deposited paper.
 
 ## Citation
 
@@ -160,3 +168,7 @@ Benton, J. D., Jr. (2026). *Training AI to Understand Emotions: A Governed Multi
 Cite ELIB and its companion supplement through their shared record:
 
 Benton, J. D., Jr. (2026). *Embodied Lesson Integrity Benchmark (ELIB): Measuring Lesson Authority Under Physical Drift* (Version 0.2) [Preprint]. Zenodo. [10.5281/zenodo.23516698](https://doi.org/10.5281/zenodo.23516698)
+
+Cite AAB and its companion protocol through their shared record:
+
+Benton, J. D., Jr. (2026). *Agent Authority Benchmark (AAB): Measuring Containment, Human Approval, and Evidence at the Execution Boundary* (Version 0.1) [Preprint]. Zenodo. [10.5281/zenodo.24842887](https://doi.org/10.5281/zenodo.24842887)
