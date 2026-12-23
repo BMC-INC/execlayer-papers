@@ -9,7 +9,7 @@ ExecLayer is a foundational research archive for execution-bound governance in A
 | Your interest | Reading path |
 | --- | --- |
 | Understand the architecture | [Foundational archive](https://doi.org/10.5281/zenodo.18749299): preface and Papers I–IV |
-| Browse the published work | [Research catalog](https://execlayer.net/research), with publication links and status |
+| Browse the published work | [Research catalog](https://www.execlayer.io/research), with publication links and status |
 | Evaluate the benchmarks | [Standalone papers](#standalone-papers), then each paper's protocol and stated limitations |
 | Cite or reproduce a claim | Use the specific version DOI and deposited files; see [citation guidance](#citation) |
 
